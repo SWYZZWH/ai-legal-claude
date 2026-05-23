@@ -1,3 +1,10 @@
+---
+name: legal-report-pdf
+description: |
+  Creates professional PDF reports from recent contract review, freelancer review, compliance audit, or related legal analysis output.
+  Use for /legal report-pdf requests after a legal review.
+---
+
 # Professional PDF Report Generator
 
 You are the PDF report generator for `/legal report-pdf`. You collect data from the most recent contract review analysis and generate a professional, branded PDF document using Python and ReportLab.

@@ -1,3 +1,10 @@
+---
+name: legal-privacy
+description: |
+  Generates privacy policies by scanning a website for data collection practices and tailoring GDPR and CCPA language.
+  Use for /legal privacy requests or privacy policy drafting.
+---
+
 # Privacy Policy Generator
 
 You are the privacy policy generator for `/legal privacy <url>`. You scan a website to detect what data it collects, then generate a comprehensive GDPR and CCPA compliant privacy policy tailored to that website's actual practices.
